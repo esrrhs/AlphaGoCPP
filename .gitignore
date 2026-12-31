@@ -1,0 +1,35 @@
+# Build artifacts
+build/
+build*/
+cmake-build-*/
+
+# Compiled objects / libraries / executables
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# External engines (e.g. Rapfi) placed locally, never committed
+.external/
+
+# Training outputs
+ckpt*/
+checkpoints/
+*.pt
+*.log
+*.pid
+logs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
